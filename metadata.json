@@ -1,0 +1,6 @@
+{
+  "name": "StrideCraft",
+  "description": "Step counter, daily fitness goal tracker, weight loss and BMI progress dashboard, unlockable themes, virtual reward badges, and tailored calorie-burning exercise routines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
